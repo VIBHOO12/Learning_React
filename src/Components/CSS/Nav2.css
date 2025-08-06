@@ -1,0 +1,207 @@
+/* ========= NAVBAR2 MAIN ========= */
+
+/* Navbar background */
+.bg {
+  background-color: rgb(164, 21, 21);
+}
+
+/* Left side links (categories) */
+.nav-links {
+  display: flex;
+  justify-content: flex-start;
+  gap: 30px;
+  width: 100%;
+  padding: 5px 20px;
+  margin-left: 100px;
+}
+
+.nav-links button {
+  color: white;
+  border: none;
+  background-color: rgb(48, 44, 44);
+  font-weight: bold;
+  font-size: 15px;
+  text-transform: uppercase;
+  transition: color 0.3s;
+}
+
+.nav-links button:hover {
+  color: #ff4d4d;
+}
+
+/* Right side links (search, bell, dark mode) */
+.nav-links2 {
+  display: flex;
+  justify-content: flex-end;
+  gap: 30px;
+  width: 100%;
+  padding: 5px 20px;
+  margin-right: 150px;
+}
+
+.navbar i {
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.navbar i:hover {
+  color: #ff4d4d;
+}
+
+/* Bell + Subscribe container */
+.bg-danger {
+  display: flex;
+  align-items: center;
+  height: 40px;
+}
+
+.bell {
+  padding: 10px;
+  margin-right: 5px;
+}
+
+/* Subscribe button */
+.subscribe-btn {
+  height: 40px;
+  background-color: transparent;
+  color: white;
+  border: none;
+  border-radius: 0;
+  padding: 0 12px;
+  transition: all 0.3s ease;
+}
+
+.subscribed-btn {
+  background-color: #8b0000;
+  color: white;
+  border: none;
+}
+
+.subscribed-btn:hover {
+  background-color: #a50000;
+}
+
+/* ========= DARK MODE ========= */
+body.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+body.dark-mode .navbar a {
+  color: white;
+}
+
+body.dark-mode .card {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+body.dark-mode input {
+  background-color: #222 !important;
+  color: white !important;
+  border: 1px solid #555 !important;
+}
+
+/* ========= RESPONSIVE ========= */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-left: 0;
+    padding: 5px 10px;
+  }
+
+  .nav-links button {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+
+  .nav-links2 {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-right: 0;
+    gap: 15px;
+  }
+
+  .bg-danger {
+    margin-top: 5px;
+    width: 100%;
+    justify-content: center;
+    height: auto;
+    padding: 5px;
+  }
+
+  .subscribe-btn {
+    width: auto;
+    font-size: 12px;
+    padding: 5px 8px;
+    height: auto;
+  }
+
+  .bell {
+    padding: 5px;
+    margin-right: 5px;
+  }
+}
+
+/* ========= NEWS CARDS ========= */
+/* Keep page from jumping */
+.news-container {
+  min-height: 500px;
+}
+
+/* Smooth fade-in for cards */
+.news-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-radius: 10px;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 0.5s forwards;
+}
+
+.news-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.news-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+.card-text {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Read More Button */
+.read-more-btn {
+  width: 120px;
+  background-color: rgb(74, 160, 240);
+  color: white;
+  border: none;
+  border-radius: 0;
+  align-self: flex-start;
+  transition: background-color 0.3s ease, width 0.3s ease;
+  margin-top: 10px;
+}
+
+.read-more-btn:hover {
+  width: 130px;
+  background-color: rgb(52, 130, 210);
+}
+
+/* Fade-in animation for cards */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

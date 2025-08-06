@@ -1,0 +1,104 @@
+/* .news-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.news-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.news-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+.card-text {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+
+.read-more-btn {
+  width: 120px;                
+  background-color: rgb(74, 160, 240); 
+  color: white;
+  border: none;
+  border-radius: 0;             
+  align-self: flex-start;         
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+.read-more-btn:hover {
+  width: 130px;  
+  background-color: rgb(52, 130, 210);         
+} */
+
+/* ========= MAIN PAGE CARDS ========= */
+.news-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.news-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.news-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+.card-text {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.read-more-btn {
+  width: 120px;                   
+  background-color: rgb(74, 160, 240); 
+  color: white;
+  border: none;
+  border-radius: 0;               
+  align-self: flex-start;         
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+.read-more-btn:hover {
+  width: 130px;  
+  background-color: rgb(52, 130, 210); 
+}
+
+/* ========= RESPONSIVE ========= */
+@media (max-width: 576px) {
+  .news-card img {
+    height: 150px;
+  }
+
+  .card-title {
+    font-size: 1rem;
+  }
+
+  .card-text {
+    font-size: 0.8rem;
+  }
+
+  .read-more-btn {
+    width: auto;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+  }
+}
